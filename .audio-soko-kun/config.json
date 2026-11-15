@@ -1,0 +1,18 @@
+{
+  "name": "Simple Pink Noise",
+  "category": "instrument",
+  "assets": [
+    {
+      "pattern": "simple-pinknoise-*-windows-x64.zip",
+      "os": "windows",
+      "arch": ["x86_64"],
+      "formats": ["clap", "vst3"]
+    },
+    {
+      "pattern": "simple-pinknoise-*-linux-x86_64.zip",
+      "os": "linux",
+      "arch": ["x86_64"],
+      "formats": ["clap", "vst3"]
+    }
+  ]
+}
