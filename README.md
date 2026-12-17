@@ -1,5 +1,7 @@
 # Simple Pink Noise
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/simple-pinknoise-audio)
+
 [English](#english) | [日本語](#日本語)
 
 Listed on [Audio Plugin Soko-kun](https://audio-soko-kun.a11v.dev/plugins/allegromoltov/simple-pinknoise-audio?lang=en), which links only to releases that passed its checks. / 音のプラグイン倉庫くんの[掲載ページ](https://audio-soko-kun.a11v.dev/plugins/allegromoltov/simple-pinknoise-audio)から、検査を通った版を入手できます。
@@ -179,3 +181,11 @@ VST is a registered trademark of Steinberg Media Technologies GmbH.
 ### 1.0.0
 
 - First release. Stereo pink noise with one volume parameter, in VST 3 and CLAP formats, for Windows x64 and Linux x86_64.
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/simple-pinknoise-audio).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
